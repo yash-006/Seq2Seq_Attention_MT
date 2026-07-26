@@ -1,0 +1,17 @@
+{
+    "Model": "Seq2Seq + Bahdanau Attention",
+    "Source Language": "English",
+    "Target Language": "French",
+    "Evaluation": {
+        "BLEU": 0.3861,
+        "ROUGE-1": 0.6667,
+        "ROUGE-2": 0.474,
+        "ROUGE-L": 0.6576,
+        "Test Loss": 9.0286,
+        "Perplexity": 8338.4932
+    },
+    "Inference": {
+        "Decoder": "Beam Search",
+        "Attention": "Bahdanau Additive Attention"
+    }
+}

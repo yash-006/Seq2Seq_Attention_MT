@@ -1,0 +1,67 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ==========================
+# Virtual Environment
+# ==========================
+venv/
+.env
+.venv/
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# Operating System Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Pytest
+# ==========================
+.pytest_cache/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Python Packaging
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+
+# ==========================
+# Model Checkpoints (Optional)
+# comment if you want to upload trained models
+# ==========================
+checkpoints/
+saved_models/
+
+# ==========================
+# Dataset (Optional)
+# Uncomment if datasets are too large
+# ==========================
+# data/processed/
+# data/tokenizer/

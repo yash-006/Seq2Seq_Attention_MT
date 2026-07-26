@@ -1,0 +1,40 @@
+Example 1
+English : How are you?
+French  : philiouches vous etes .es .
+------------------------------------------------------------
+Example 2
+English : I love machine learning.
+French  : l'amour a ecrire l'apprentissage pur .
+------------------------------------------------------------
+Example 3
+English : This project uses attention mechanism.
+French  : la commerce electronique prodimit mecanisme mecanisme .
+------------------------------------------------------------
+Example 4
+English : The weather is very nice today.
+French  : le temps horrible de temps est tres agreable aujourd'hui .
+------------------------------------------------------------
+Example 5
+English : Open the door.
+French  : uche la porte a porte !
+------------------------------------------------------------
+Example 6
+English : Please help me.
+French  : l'orition m'aider aide .
+------------------------------------------------------------
+Example 7
+English : I am a computer science student.
+French  : philippe est une etudiante de secours d'anglais .
+------------------------------------------------------------
+Example 8
+English : Where is the railway station?
+French  : ukman est la gare de la gare .
+------------------------------------------------------------
+Example 9
+English : Good morning.
+French  : uk matin matin .
+------------------------------------------------------------
+Example 10
+English : Thank you very much.
+French  : prematuree tu as beaucoup tres bien .
+------------------------------------------------------------
